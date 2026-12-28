@@ -1,0 +1,750 @@
+Nimbus Ledger (fictional company — sample listing) is hiring a Backend Engineer (Python).
+
+About the role:
+- Design and build REST APIs for our payments ledger.
+- Model relational data and write efficient SQL queries.
+- Write unit and integration tests.
+- Containerise services and support deployments.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in Computer Science or a related field.
+- Hands-on experience with Python.
+- Hands-on experience with FastAPI.
+- Hands-on experience with PostgreSQL.
+- Hands-on experience with REST API.
+- Hands-on experience with Docker.
+- Hands-on experience with Git.
+
+Nice to have:
+- Redis
+- AWS
+- Kubernetes
+
+---
+Quillstack Systems (fictional company — sample listing) is hiring a Software Development Engineer I.
+
+About the role:
+- Implement features in large Java services.
+- Participate in code reviews and design discussions.
+- Debug production issues with senior engineers.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- B.Tech / B.E. in Computer Science, IT or related discipline.
+- Hands-on experience with Java.
+- Hands-on experience with Data Structures.
+- Hands-on experience with Algorithms.
+- Hands-on experience with Object-Oriented Programming.
+- Hands-on experience with SQL.
+
+Nice to have:
+- Spring Boot
+- AWS
+
+---
+Pixelgrove Labs (fictional company — sample listing) is hiring a Frontend Developer (React).
+
+About the role:
+- Build accessible, responsive user interfaces.
+- Translate Figma designs into reusable components.
+- Integrate REST APIs and manage client state.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree or equivalent practical experience.
+- Hands-on experience with JavaScript.
+- Hands-on experience with TypeScript.
+- Hands-on experience with React.
+- Hands-on experience with HTML.
+- Hands-on experience with CSS.
+- Hands-on experience with Git.
+
+Nice to have:
+- Next.js
+- Tailwind CSS
+- Jest
+- Figma
+
+---
+Brightloom Commerce (fictional company — sample listing) is hiring a Full Stack Developer (MERN).
+
+About the role:
+- Develop end-to-end features for our e-commerce storefront.
+- Build Node.js APIs backed by MongoDB.
+- Optimise page performance.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with JavaScript.
+- Hands-on experience with React.
+- Hands-on experience with Node.js.
+- Hands-on experience with Express.js.
+- Hands-on experience with MongoDB.
+- Hands-on experience with REST API.
+
+Nice to have:
+- Redux
+- Docker
+- AWS
+
+---
+Cortexa Analytics (fictional company — sample listing) is hiring a Machine Learning Engineer.
+
+About the role:
+- Train, evaluate and deploy ML models for demand forecasting.
+- Build feature pipelines.
+- Monitor model performance in production.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's or Master's degree in Computer Science, Statistics or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Machine Learning.
+- Hands-on experience with scikit-learn.
+- Hands-on experience with PyTorch.
+- Hands-on experience with SQL.
+- Hands-on experience with Pandas.
+
+Nice to have:
+- MLOps
+- Docker
+- AWS
+- Apache Spark
+
+---
+Monsoon Metrics (fictional company — sample listing) is hiring a Data Scientist.
+
+About the role:
+- Design experiments and analyse A/B tests.
+- Build predictive models for customer churn.
+- Communicate insights to business stakeholders.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's or Master's degree in Statistics, Mathematics, Computer Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Statistics.
+- Hands-on experience with Machine Learning.
+- Hands-on experience with SQL.
+- Hands-on experience with Pandas.
+- Hands-on experience with Data Visualization.
+
+Nice to have:
+- Tableau
+- XGBoost
+- R
+
+---
+Lexicon Forge (fictional company — sample listing) is hiring a NLP Engineer.
+
+About the role:
+- Fine-tune transformer models for document classification.
+- Build text extraction pipelines.
+- Evaluate models with rigorous offline metrics.
+
+Requirements:
+- 2+ years of professional experience.
+- Master's degree in Computer Science or related field preferred; Bachelor's with strong experience considered.
+- Hands-on experience with Python.
+- Hands-on experience with Natural Language Processing.
+- Hands-on experience with PyTorch.
+- Hands-on experience with Hugging Face.
+- Hands-on experience with Deep Learning.
+
+Nice to have:
+- spaCy
+- Generative AI
+- Docker
+
+---
+Saffron Retail Insights (fictional company — sample listing) is hiring a Data Analyst.
+
+About the role:
+- Build dashboards tracking sales KPIs.
+- Write SQL queries to answer business questions.
+- Clean and validate data.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Bachelor's degree in any quantitative discipline.
+- Hands-on experience with SQL.
+- Hands-on experience with Excel.
+- Hands-on experience with Data Analysis.
+- Hands-on experience with Power BI.
+- Hands-on experience with Statistics.
+
+Nice to have:
+- Python
+- Tableau
+
+---
+Ironclad Cloudworks (fictional company — sample listing) is hiring a DevOps Engineer.
+
+About the role:
+- Maintain Kubernetes clusters and CI/CD pipelines.
+- Automate infrastructure with Terraform.
+- Improve observability and incident response.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with Linux.
+- Hands-on experience with Docker.
+- Hands-on experience with Kubernetes.
+- Hands-on experience with CI/CD.
+- Hands-on experience with AWS.
+- Hands-on experience with Terraform.
+
+Nice to have:
+- Prometheus
+- Grafana
+- Python
+- Bash
+
+---
+Bluepeak Infra (fictional company — sample listing) is hiring a Cloud Engineer (Azure).
+
+About the role:
+- Design secure Azure landing zones.
+- Manage infrastructure as code.
+- Guide teams on cloud best practices.
+
+Requirements:
+- 3+ years of professional experience.
+- Bachelor's degree in Engineering.
+- Hands-on experience with Azure.
+- Hands-on experience with Terraform.
+- Hands-on experience with Linux.
+- Hands-on experience with Computer Networks.
+
+Nice to have:
+- Kubernetes
+- PowerShell
+- CI/CD
+
+---
+Tealeaf Mobile (fictional company — sample listing) is hiring a Android Developer.
+
+About the role:
+- Build features for a consumer Android app.
+- Write clean, testable Kotlin.
+- Collaborate with designers.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Computer Science or equivalent.
+- Hands-on experience with Kotlin.
+- Hands-on experience with Android.
+- Hands-on experience with Jetpack Compose.
+- Hands-on experience with REST API.
+- Hands-on experience with Git.
+
+Nice to have:
+- Firebase
+- Java
+- Unit Testing
+
+---
+Tealeaf Mobile (fictional company — sample listing) is hiring a iOS Developer.
+
+About the role:
+- Ship high-quality iOS features.
+- Improve app performance and stability.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in Computer Science or equivalent.
+- Hands-on experience with Swift.
+- Hands-on experience with iOS.
+- Hands-on experience with SwiftUI.
+- Hands-on experience with REST API.
+- Hands-on experience with Git.
+
+Nice to have:
+- Objective-C
+- Firebase
+
+---
+Kitepath Apps (fictional company — sample listing) is hiring a Flutter Developer Intern.
+
+About the role:
+- Build cross-platform screens in Flutter.
+- Fix bugs and write widget tests.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Currently pursuing a B.Tech / BCA or related degree.
+- Hands-on experience with Dart.
+- Hands-on experience with Flutter.
+- Hands-on experience with Git.
+
+Nice to have:
+- Firebase
+- REST API
+
+---
+Quillstack Systems (fictional company — sample listing) is hiring a Software Engineering Intern.
+
+About the role:
+- Work on a scoped project with a mentor.
+- Write and test production code.
+- Present your work at the end of the internship.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Final-year students pursuing a Bachelor's degree in Computer Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Data Structures.
+- Hands-on experience with Algorithms.
+- Hands-on experience with Git.
+
+Nice to have:
+- SQL
+- Linux
+- JavaScript
+
+---
+Cortexa Analytics (fictional company — sample listing) is hiring a Machine Learning Intern.
+
+About the role:
+- Prototype models on real datasets.
+- Run experiments and document results.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Pursuing a Bachelor's or Master's degree in Computer Science, Data Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Machine Learning.
+- Hands-on experience with Pandas.
+- Hands-on experience with NumPy.
+- Hands-on experience with scikit-learn.
+
+Nice to have:
+- PyTorch
+- TensorFlow
+- SQL
+
+---
+Riverbed Data Co. (fictional company — sample listing) is hiring a Data Engineer.
+
+About the role:
+- Build and maintain batch and streaming pipelines.
+- Model data for analytics.
+- Ensure data quality.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with SQL.
+- Hands-on experience with Apache Spark.
+- Hands-on experience with Airflow.
+- Hands-on experience with Data Engineering.
+
+Nice to have:
+- Apache Kafka
+- Snowflake
+- AWS
+
+---
+Ironclad Cloudworks (fictional company — sample listing) is hiring a Site Reliability Engineer.
+
+About the role:
+- Own reliability of core services.
+- Define SLOs and lead incident reviews.
+- Automate toil.
+
+Requirements:
+- 3+ years of professional experience.
+- Bachelor's degree in Computer Science or equivalent experience.
+- Hands-on experience with Linux.
+- Hands-on experience with Kubernetes.
+- Hands-on experience with Go.
+- Hands-on experience with Prometheus.
+- Hands-on experience with System Design.
+
+Nice to have:
+- Terraform
+- AWS
+- Python
+
+---
+Granite Fintech (fictional company — sample listing) is hiring a Java Backend Developer.
+
+About the role:
+- Develop microservices for lending products.
+- Optimise database queries.
+- Ensure high availability.
+
+Requirements:
+- 3+ years of professional experience.
+- B.Tech / M.Tech in Computer Science or related field.
+- Hands-on experience with Java.
+- Hands-on experience with Spring Boot.
+- Hands-on experience with Microservices.
+- Hands-on experience with MySQL.
+- Hands-on experience with REST API.
+
+Nice to have:
+- Apache Kafka
+- Docker
+- Redis
+
+---
+Checkpoint Quality Labs (fictional company — sample listing) is hiring a QA Automation Engineer.
+
+About the role:
+- Build automated UI and API test suites.
+- Integrate tests into CI pipelines.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Engineering or Computer Science.
+- Hands-on experience with Selenium.
+- Hands-on experience with Java.
+- Hands-on experience with Unit Testing.
+- Hands-on experience with Jira.
+
+Nice to have:
+- Cypress
+- CI/CD
+- Postman
+
+---
+Pixelgrove Labs (fictional company — sample listing) is hiring a UI/UX Designer.
+
+About the role:
+- Run user research and usability tests.
+- Create wireframes, prototypes and design systems.
+
+Requirements:
+- 1+ years of professional experience.
+- Degree in Design, HCI or related field, or equivalent portfolio.
+- Hands-on experience with Figma.
+- Hands-on experience with UI/UX Design.
+- Hands-on experience with Responsive Design.
+
+Nice to have:
+- HTML
+- CSS
+- Adobe XD
+
+---
+Sentinel Grid (fictional company — sample listing) is hiring a Cybersecurity Analyst.
+
+About the role:
+- Monitor security alerts.
+- Perform vulnerability assessments.
+- Document incidents and remediations.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Computer Science, IT or related field.
+- Hands-on experience with Cybersecurity.
+- Hands-on experience with Computer Networks.
+- Hands-on experience with Linux.
+- Hands-on experience with Penetration Testing.
+
+Nice to have:
+- Python
+- Bash
+
+---
+Voltaic Devices (fictional company — sample listing) is hiring a Embedded Systems Engineer.
+
+About the role:
+- Develop firmware for sensor devices.
+- Debug hardware/software integration issues.
+
+Requirements:
+- 1+ years of professional experience.
+- B.Tech / B.E. in Electronics, Electrical or related field.
+- Hands-on experience with C.
+- Hands-on experience with C++.
+- Hands-on experience with Embedded Systems.
+- Hands-on experience with Linux.
+
+Nice to have:
+- IoT
+- Python
+- Verilog
+
+---
+Saffron Retail Insights (fictional company — sample listing) is hiring a Business Analyst.
+
+About the role:
+- Gather requirements from stakeholders.
+- Analyse processes and recommend improvements.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree; MBA preferred.
+- Hands-on experience with Excel.
+- Hands-on experience with SQL.
+- Hands-on experience with Data Analysis.
+- Hands-on experience with Communication.
+
+Nice to have:
+- Power BI
+- Agile
+- Jira
+
+---
+Brightloom Commerce (fictional company — sample listing) is hiring a Product Manager (Associate).
+
+About the role:
+- Define product requirements.
+- Prioritise the roadmap with engineering and design.
+- Track product metrics.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Engineering or Business; MBA is a plus.
+- Hands-on experience with Product Management.
+- Hands-on experience with Communication.
+- Hands-on experience with Data Analysis.
+- Hands-on experience with Agile.
+
+Nice to have:
+- SQL
+- Figma
+
+---
+Opticore Robotics (fictional company — sample listing) is hiring a Computer Vision Engineer.
+
+About the role:
+- Develop perception models for warehouse robots.
+- Optimise inference for edge devices.
+
+Requirements:
+- 2+ years of professional experience.
+- Master's degree in Computer Science, Electronics or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Computer Vision.
+- Hands-on experience with OpenCV.
+- Hands-on experience with Deep Learning.
+- Hands-on experience with PyTorch.
+
+Nice to have:
+- C++
+- Docker
+
+---
+Lexicon Forge (fictional company — sample listing) is hiring a Generative AI Engineer.
+
+About the role:
+- Build retrieval-augmented generation pipelines.
+- Evaluate LLM outputs.
+- Ship LLM features to production.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Generative AI.
+- Hands-on experience with LangChain.
+- Hands-on experience with REST API.
+- Hands-on experience with Natural Language Processing.
+
+Nice to have:
+- Docker
+- AWS
+- FastAPI
+
+---
+Lotus Civic Tech (fictional company — sample listing) is hiring a Junior Python Developer.
+
+About the role:
+- Build web portals for civic services.
+- Write Django models, views and tests.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- B.Tech / BCA / MCA in Computer Science or related field.
+- Hands-on experience with Python.
+- Hands-on experience with Django.
+- Hands-on experience with SQL.
+- Hands-on experience with Git.
+- Hands-on experience with HTML.
+
+Nice to have:
+- PostgreSQL
+- JavaScript
+- Docker
+
+---
+Lotus Civic Tech (fictional company — sample listing) is hiring a Web Developer Intern.
+
+About the role:
+- Build responsive web pages.
+- Fix UI bugs.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Students pursuing any undergraduate degree.
+- Hands-on experience with HTML.
+- Hands-on experience with CSS.
+- Hands-on experience with JavaScript.
+
+Nice to have:
+- React
+- Git
+- Bootstrap
+
+---
+Granite Fintech (fictional company — sample listing) is hiring a Database Administrator.
+
+About the role:
+- Manage backups, replication and upgrades.
+- Tune query performance.
+- Plan capacity.
+
+Requirements:
+- 3+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with PostgreSQL.
+- Hands-on experience with MySQL.
+- Hands-on experience with SQL.
+- Hands-on experience with Linux.
+
+Nice to have:
+- AWS
+- Bash
+- Python
+
+---
+Chainmint Studio (fictional company — sample listing) is hiring a Blockchain Developer.
+
+About the role:
+- Write and audit smart contracts.
+- Build dApp front-ends.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree or equivalent experience.
+- Hands-on experience with Solidity.
+- Hands-on experience with Blockchain.
+- Hands-on experience with JavaScript.
+- Hands-on experience with Node.js.
+
+Nice to have:
+- TypeScript
+- React
+
+---
+Kitepath Apps (fictional company — sample listing) is hiring a Game Developer (Unity).
+
+About the role:
+- Implement gameplay systems in Unity.
+- Optimise rendering performance.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in Computer Science or related field.
+- Hands-on experience with C#.
+- Hands-on experience with Unity.
+- Hands-on experience with Object-Oriented Programming.
+
+Nice to have:
+- Blockchain
+- Git
+
+---
+Nimbus Ledger (fictional company — sample listing) is hiring a Senior Full Stack Engineer.
+
+About the role:
+- Lead design of major features.
+- Mentor engineers.
+- Own services end-to-end.
+
+Requirements:
+- 5+ years of professional experience.
+- Bachelor's degree in Computer Science or equivalent experience.
+- Hands-on experience with TypeScript.
+- Hands-on experience with React.
+- Hands-on experience with Node.js.
+- Hands-on experience with PostgreSQL.
+- Hands-on experience with System Design.
+- Hands-on experience with AWS.
+
+Nice to have:
+- GraphQL
+- Kubernetes
+- Leadership
+
+---
+Quillstack Systems (fictional company — sample listing) is hiring a Technical Writer.
+
+About the role:
+- Write developer documentation and API guides.
+- Work with engineers to document features.
+
+Requirements:
+- 1+ years of professional experience.
+- Bachelor's degree in English, Communications, Computer Science or related field.
+- Hands-on experience with Technical Writing.
+- Hands-on experience with Communication.
+- Hands-on experience with Git.
+
+Nice to have:
+- REST API
+- HTML
+
+---
+Brightloom Commerce (fictional company — sample listing) is hiring a Digital Marketing Associate.
+
+About the role:
+- Run campaigns across channels.
+- Track and report campaign metrics.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Bachelor's degree in Marketing, Business or related field.
+- Hands-on experience with Digital Marketing.
+- Hands-on experience with SEO.
+- Hands-on experience with Communication.
+- Hands-on experience with Excel.
+
+Nice to have:
+- Data Analysis
+
+---
+Indus Language Lab (Academic, sample) (fictional company — sample listing) is hiring a Research Assistant – NLP.
+
+About the role:
+- Build datasets for Indic language tasks.
+- Run baseline experiments.
+- Co-author reports.
+
+Requirements:
+- Freshers / entry-level candidates welcome.
+- Bachelor's or Master's degree in Computer Science or Linguistics.
+- Hands-on experience with Python.
+- Hands-on experience with Natural Language Processing.
+- Hands-on experience with Machine Learning.
+
+Nice to have:
+- PyTorch
+- Hugging Face
+- NLTK
+
+---
+Monsoon Metrics (fictional company — sample listing) is hiring a Power BI Developer.
+
+About the role:
+- Design semantic models and dashboards.
+- Optimise DAX measures.
+
+Requirements:
+- 2+ years of professional experience.
+- Bachelor's degree in any discipline.
+- Hands-on experience with Power BI.
+- Hands-on experience with SQL.
+- Hands-on experience with Data Visualization.
+- Hands-on experience with Excel.
+
+Nice to have:
+- Python
+- Azure

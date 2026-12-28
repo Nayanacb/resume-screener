@@ -1,0 +1,912 @@
+[
+  {
+    "title": "Backend Engineer (Python)",
+    "company": "Nimbus Ledger",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "REST API",
+      "Docker",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Redis",
+      "AWS",
+      "Kubernetes"
+    ],
+    "summary": "Design and build REST APIs for our payments ledger. 6 core skills required.",
+    "description": "Nimbus Ledger (fictional company — sample listing) is hiring a Backend Engineer (Python).\n\nAbout the role:\n- Design and build REST APIs for our payments ledger.\n- Model relational data and write efficient SQL queries.\n- Write unit and integration tests.\n- Containerise services and support deployments.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in Computer Science or a related field.\n- Hands-on experience with Python.\n- Hands-on experience with FastAPI.\n- Hands-on experience with PostgreSQL.\n- Hands-on experience with REST API.\n- Hands-on experience with Docker.\n- Hands-on experience with Git.\n\nNice to have:\n- Redis\n- AWS\n- Kubernetes\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Software Development Engineer I",
+    "company": "Quillstack Systems",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_min": 0,
+    "experience_max": 2,
+    "experience_level": "Entry",
+    "required_skills": [
+      "Java",
+      "Data Structures",
+      "Algorithms",
+      "Object-Oriented Programming",
+      "SQL"
+    ],
+    "preferred_skills": [
+      "Spring Boot",
+      "AWS"
+    ],
+    "summary": "Implement features in large Java services. 5 core skills required.",
+    "description": "Quillstack Systems (fictional company — sample listing) is hiring a Software Development Engineer I.\n\nAbout the role:\n- Implement features in large Java services.\n- Participate in code reviews and design discussions.\n- Debug production issues with senior engineers.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- B.Tech / B.E. in Computer Science, IT or related discipline.\n- Hands-on experience with Java.\n- Hands-on experience with Data Structures.\n- Hands-on experience with Algorithms.\n- Hands-on experience with Object-Oriented Programming.\n- Hands-on experience with SQL.\n\nNice to have:\n- Spring Boot\n- AWS\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Frontend Developer (React)",
+    "company": "Pixelgrove Labs",
+    "location": "Remote (India)",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Tailwind CSS",
+      "Jest",
+      "Figma"
+    ],
+    "summary": "Build accessible, responsive user interfaces. 6 core skills required.",
+    "description": "Pixelgrove Labs (fictional company — sample listing) is hiring a Frontend Developer (React).\n\nAbout the role:\n- Build accessible, responsive user interfaces.\n- Translate Figma designs into reusable components.\n- Integrate REST APIs and manage client state.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree or equivalent practical experience.\n- Hands-on experience with JavaScript.\n- Hands-on experience with TypeScript.\n- Hands-on experience with React.\n- Hands-on experience with HTML.\n- Hands-on experience with CSS.\n- Hands-on experience with Git.\n\nNice to have:\n- Next.js\n- Tailwind CSS\n- Jest\n- Figma\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Full Stack Developer (MERN)",
+    "company": "Brightloom Commerce",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Redux",
+      "Docker",
+      "AWS"
+    ],
+    "summary": "Develop end-to-end features for our e-commerce storefront. 6 core skills required.",
+    "description": "Brightloom Commerce (fictional company — sample listing) is hiring a Full Stack Developer (MERN).\n\nAbout the role:\n- Develop end-to-end features for our e-commerce storefront.\n- Build Node.js APIs backed by MongoDB.\n- Optimise page performance.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with JavaScript.\n- Hands-on experience with React.\n- Hands-on experience with Node.js.\n- Hands-on experience with Express.js.\n- Hands-on experience with MongoDB.\n- Hands-on experience with REST API.\n\nNice to have:\n- Redux\n- Docker\n- AWS\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Cortexa Analytics",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "scikit-learn",
+      "PyTorch",
+      "SQL",
+      "Pandas"
+    ],
+    "preferred_skills": [
+      "MLOps",
+      "Docker",
+      "AWS",
+      "Apache Spark"
+    ],
+    "summary": "Train, evaluate and deploy ML models for demand forecasting. 6 core skills required.",
+    "description": "Cortexa Analytics (fictional company — sample listing) is hiring a Machine Learning Engineer.\n\nAbout the role:\n- Train, evaluate and deploy ML models for demand forecasting.\n- Build feature pipelines.\n- Monitor model performance in production.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's or Master's degree in Computer Science, Statistics or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Machine Learning.\n- Hands-on experience with scikit-learn.\n- Hands-on experience with PyTorch.\n- Hands-on experience with SQL.\n- Hands-on experience with Pandas.\n\nNice to have:\n- MLOps\n- Docker\n- AWS\n- Apache Spark\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Monsoon Metrics",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Pandas",
+      "Data Visualization"
+    ],
+    "preferred_skills": [
+      "Tableau",
+      "XGBoost",
+      "R"
+    ],
+    "summary": "Design experiments and analyse A/B tests. 6 core skills required.",
+    "description": "Monsoon Metrics (fictional company — sample listing) is hiring a Data Scientist.\n\nAbout the role:\n- Design experiments and analyse A/B tests.\n- Build predictive models for customer churn.\n- Communicate insights to business stakeholders.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's or Master's degree in Statistics, Mathematics, Computer Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Statistics.\n- Hands-on experience with Machine Learning.\n- Hands-on experience with SQL.\n- Hands-on experience with Pandas.\n- Hands-on experience with Data Visualization.\n\nNice to have:\n- Tableau\n- XGBoost\n- R\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "NLP Engineer",
+    "company": "Lexicon Forge",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "Natural Language Processing",
+      "PyTorch",
+      "Hugging Face",
+      "Deep Learning"
+    ],
+    "preferred_skills": [
+      "spaCy",
+      "Generative AI",
+      "Docker"
+    ],
+    "summary": "Fine-tune transformer models for document classification. 5 core skills required.",
+    "description": "Lexicon Forge (fictional company — sample listing) is hiring a NLP Engineer.\n\nAbout the role:\n- Fine-tune transformer models for document classification.\n- Build text extraction pipelines.\n- Evaluate models with rigorous offline metrics.\n\nRequirements:\n- 2+ years of professional experience.\n- Master's degree in Computer Science or related field preferred; Bachelor's with strong experience considered.\n- Hands-on experience with Python.\n- Hands-on experience with Natural Language Processing.\n- Hands-on experience with PyTorch.\n- Hands-on experience with Hugging Face.\n- Hands-on experience with Deep Learning.\n\nNice to have:\n- spaCy\n- Generative AI\n- Docker\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Saffron Retail Insights",
+    "location": "Gurugram, India",
+    "employment_type": "Full-time",
+    "experience_min": 0,
+    "experience_max": 2,
+    "experience_level": "Entry",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Analysis",
+      "Power BI",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Tableau"
+    ],
+    "summary": "Build dashboards tracking sales KPIs. 5 core skills required.",
+    "description": "Saffron Retail Insights (fictional company — sample listing) is hiring a Data Analyst.\n\nAbout the role:\n- Build dashboards tracking sales KPIs.\n- Write SQL queries to answer business questions.\n- Clean and validate data.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Bachelor's degree in any quantitative discipline.\n- Hands-on experience with SQL.\n- Hands-on experience with Excel.\n- Hands-on experience with Data Analysis.\n- Hands-on experience with Power BI.\n- Hands-on experience with Statistics.\n\nNice to have:\n- Python\n- Tableau\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Ironclad Cloudworks",
+    "location": "Chennai, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "AWS",
+      "Terraform"
+    ],
+    "preferred_skills": [
+      "Prometheus",
+      "Grafana",
+      "Python",
+      "Bash"
+    ],
+    "summary": "Maintain Kubernetes clusters and CI/CD pipelines. 6 core skills required.",
+    "description": "Ironclad Cloudworks (fictional company — sample listing) is hiring a DevOps Engineer.\n\nAbout the role:\n- Maintain Kubernetes clusters and CI/CD pipelines.\n- Automate infrastructure with Terraform.\n- Improve observability and incident response.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with Linux.\n- Hands-on experience with Docker.\n- Hands-on experience with Kubernetes.\n- Hands-on experience with CI/CD.\n- Hands-on experience with AWS.\n- Hands-on experience with Terraform.\n\nNice to have:\n- Prometheus\n- Grafana\n- Python\n- Bash\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Cloud Engineer (Azure)",
+    "company": "Bluepeak Infra",
+    "location": "Noida, India",
+    "employment_type": "Full-time",
+    "experience_min": 3,
+    "experience_max": 6,
+    "experience_level": "Senior",
+    "required_skills": [
+      "Azure",
+      "Terraform",
+      "Linux",
+      "Computer Networks"
+    ],
+    "preferred_skills": [
+      "Kubernetes",
+      "PowerShell",
+      "CI/CD"
+    ],
+    "summary": "Design secure Azure landing zones. 4 core skills required.",
+    "description": "Bluepeak Infra (fictional company — sample listing) is hiring a Cloud Engineer (Azure).\n\nAbout the role:\n- Design secure Azure landing zones.\n- Manage infrastructure as code.\n- Guide teams on cloud best practices.\n\nRequirements:\n- 3+ years of professional experience.\n- Bachelor's degree in Engineering.\n- Hands-on experience with Azure.\n- Hands-on experience with Terraform.\n- Hands-on experience with Linux.\n- Hands-on experience with Computer Networks.\n\nNice to have:\n- Kubernetes\n- PowerShell\n- CI/CD\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Android Developer",
+    "company": "Tealeaf Mobile",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Kotlin",
+      "Android",
+      "Jetpack Compose",
+      "REST API",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Firebase",
+      "Java",
+      "Unit Testing"
+    ],
+    "summary": "Build features for a consumer Android app. 5 core skills required.",
+    "description": "Tealeaf Mobile (fictional company — sample listing) is hiring a Android Developer.\n\nAbout the role:\n- Build features for a consumer Android app.\n- Write clean, testable Kotlin.\n- Collaborate with designers.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Computer Science or equivalent.\n- Hands-on experience with Kotlin.\n- Hands-on experience with Android.\n- Hands-on experience with Jetpack Compose.\n- Hands-on experience with REST API.\n- Hands-on experience with Git.\n\nNice to have:\n- Firebase\n- Java\n- Unit Testing\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "iOS Developer",
+    "company": "Tealeaf Mobile",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Swift",
+      "iOS",
+      "SwiftUI",
+      "REST API",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Objective-C",
+      "Firebase"
+    ],
+    "summary": "Ship high-quality iOS features. 5 core skills required.",
+    "description": "Tealeaf Mobile (fictional company — sample listing) is hiring a iOS Developer.\n\nAbout the role:\n- Ship high-quality iOS features.\n- Improve app performance and stability.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in Computer Science or equivalent.\n- Hands-on experience with Swift.\n- Hands-on experience with iOS.\n- Hands-on experience with SwiftUI.\n- Hands-on experience with REST API.\n- Hands-on experience with Git.\n\nNice to have:\n- Objective-C\n- Firebase\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Flutter Developer Intern",
+    "company": "Kitepath Apps",
+    "location": "Patna, India",
+    "employment_type": "Internship",
+    "experience_min": 0,
+    "experience_max": 1,
+    "experience_level": "Internship",
+    "required_skills": [
+      "Dart",
+      "Flutter",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Firebase",
+      "REST API"
+    ],
+    "summary": "Build cross-platform screens in Flutter. 3 core skills required.",
+    "description": "Kitepath Apps (fictional company — sample listing) is hiring a Flutter Developer Intern.\n\nAbout the role:\n- Build cross-platform screens in Flutter.\n- Fix bugs and write widget tests.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Currently pursuing a B.Tech / BCA or related degree.\n- Hands-on experience with Dart.\n- Hands-on experience with Flutter.\n- Hands-on experience with Git.\n\nNice to have:\n- Firebase\n- REST API\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Software Engineering Intern",
+    "company": "Quillstack Systems",
+    "location": "Remote (India)",
+    "employment_type": "Internship",
+    "experience_min": 0,
+    "experience_max": 1,
+    "experience_level": "Internship",
+    "required_skills": [
+      "Python",
+      "Data Structures",
+      "Algorithms",
+      "Git"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "Linux",
+      "JavaScript"
+    ],
+    "summary": "Work on a scoped project with a mentor. 4 core skills required.",
+    "description": "Quillstack Systems (fictional company — sample listing) is hiring a Software Engineering Intern.\n\nAbout the role:\n- Work on a scoped project with a mentor.\n- Write and test production code.\n- Present your work at the end of the internship.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Final-year students pursuing a Bachelor's degree in Computer Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Data Structures.\n- Hands-on experience with Algorithms.\n- Hands-on experience with Git.\n\nNice to have:\n- SQL\n- Linux\n- JavaScript\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Machine Learning Intern",
+    "company": "Cortexa Analytics",
+    "location": "Bengaluru, India",
+    "employment_type": "Internship",
+    "experience_min": 0,
+    "experience_max": 1,
+    "experience_level": "Internship",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "NumPy",
+      "scikit-learn"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "TensorFlow",
+      "SQL"
+    ],
+    "summary": "Prototype models on real datasets. 5 core skills required.",
+    "description": "Cortexa Analytics (fictional company — sample listing) is hiring a Machine Learning Intern.\n\nAbout the role:\n- Prototype models on real datasets.\n- Run experiments and document results.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Pursuing a Bachelor's or Master's degree in Computer Science, Data Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Machine Learning.\n- Hands-on experience with Pandas.\n- Hands-on experience with NumPy.\n- Hands-on experience with scikit-learn.\n\nNice to have:\n- PyTorch\n- TensorFlow\n- SQL\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Riverbed Data Co.",
+    "location": "Hyderabad, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Airflow",
+      "Data Engineering"
+    ],
+    "preferred_skills": [
+      "Apache Kafka",
+      "Snowflake",
+      "AWS"
+    ],
+    "summary": "Build and maintain batch and streaming pipelines. 5 core skills required.",
+    "description": "Riverbed Data Co. (fictional company — sample listing) is hiring a Data Engineer.\n\nAbout the role:\n- Build and maintain batch and streaming pipelines.\n- Model data for analytics.\n- Ensure data quality.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with SQL.\n- Hands-on experience with Apache Spark.\n- Hands-on experience with Airflow.\n- Hands-on experience with Data Engineering.\n\nNice to have:\n- Apache Kafka\n- Snowflake\n- AWS\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Site Reliability Engineer",
+    "company": "Ironclad Cloudworks",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_min": 3,
+    "experience_max": 7,
+    "experience_level": "Senior",
+    "required_skills": [
+      "Linux",
+      "Kubernetes",
+      "Go",
+      "Prometheus",
+      "System Design"
+    ],
+    "preferred_skills": [
+      "Terraform",
+      "AWS",
+      "Python"
+    ],
+    "summary": "Own reliability of core services. 5 core skills required.",
+    "description": "Ironclad Cloudworks (fictional company — sample listing) is hiring a Site Reliability Engineer.\n\nAbout the role:\n- Own reliability of core services.\n- Define SLOs and lead incident reviews.\n- Automate toil.\n\nRequirements:\n- 3+ years of professional experience.\n- Bachelor's degree in Computer Science or equivalent experience.\n- Hands-on experience with Linux.\n- Hands-on experience with Kubernetes.\n- Hands-on experience with Go.\n- Hands-on experience with Prometheus.\n- Hands-on experience with System Design.\n\nNice to have:\n- Terraform\n- AWS\n- Python\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Java Backend Developer",
+    "company": "Granite Fintech",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_min": 3,
+    "experience_max": 6,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "MySQL",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "Apache Kafka",
+      "Docker",
+      "Redis"
+    ],
+    "summary": "Develop microservices for lending products. 5 core skills required.",
+    "description": "Granite Fintech (fictional company — sample listing) is hiring a Java Backend Developer.\n\nAbout the role:\n- Develop microservices for lending products.\n- Optimise database queries.\n- Ensure high availability.\n\nRequirements:\n- 3+ years of professional experience.\n- B.Tech / M.Tech in Computer Science or related field.\n- Hands-on experience with Java.\n- Hands-on experience with Spring Boot.\n- Hands-on experience with Microservices.\n- Hands-on experience with MySQL.\n- Hands-on experience with REST API.\n\nNice to have:\n- Apache Kafka\n- Docker\n- Redis\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "QA Automation Engineer",
+    "company": "Checkpoint Quality Labs",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Selenium",
+      "Java",
+      "Unit Testing",
+      "Jira"
+    ],
+    "preferred_skills": [
+      "Cypress",
+      "CI/CD",
+      "Postman"
+    ],
+    "summary": "Build automated UI and API test suites. 4 core skills required.",
+    "description": "Checkpoint Quality Labs (fictional company — sample listing) is hiring a QA Automation Engineer.\n\nAbout the role:\n- Build automated UI and API test suites.\n- Integrate tests into CI pipelines.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Engineering or Computer Science.\n- Hands-on experience with Selenium.\n- Hands-on experience with Java.\n- Hands-on experience with Unit Testing.\n- Hands-on experience with Jira.\n\nNice to have:\n- Cypress\n- CI/CD\n- Postman\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "Pixelgrove Labs",
+    "location": "Remote (India)",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Figma",
+      "UI/UX Design",
+      "Responsive Design"
+    ],
+    "preferred_skills": [
+      "HTML",
+      "CSS",
+      "Adobe XD"
+    ],
+    "summary": "Run user research and usability tests. 3 core skills required.",
+    "description": "Pixelgrove Labs (fictional company — sample listing) is hiring a UI/UX Designer.\n\nAbout the role:\n- Run user research and usability tests.\n- Create wireframes, prototypes and design systems.\n\nRequirements:\n- 1+ years of professional experience.\n- Degree in Design, HCI or related field, or equivalent portfolio.\n- Hands-on experience with Figma.\n- Hands-on experience with UI/UX Design.\n- Hands-on experience with Responsive Design.\n\nNice to have:\n- HTML\n- CSS\n- Adobe XD\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "Sentinel Grid",
+    "location": "Delhi, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Cybersecurity",
+      "Computer Networks",
+      "Linux",
+      "Penetration Testing"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Bash"
+    ],
+    "summary": "Monitor security alerts. 4 core skills required.",
+    "description": "Sentinel Grid (fictional company — sample listing) is hiring a Cybersecurity Analyst.\n\nAbout the role:\n- Monitor security alerts.\n- Perform vulnerability assessments.\n- Document incidents and remediations.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Computer Science, IT or related field.\n- Hands-on experience with Cybersecurity.\n- Hands-on experience with Computer Networks.\n- Hands-on experience with Linux.\n- Hands-on experience with Penetration Testing.\n\nNice to have:\n- Python\n- Bash\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "company": "Voltaic Devices",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "IoT",
+      "Python",
+      "Verilog"
+    ],
+    "summary": "Develop firmware for sensor devices. 4 core skills required.",
+    "description": "Voltaic Devices (fictional company — sample listing) is hiring a Embedded Systems Engineer.\n\nAbout the role:\n- Develop firmware for sensor devices.\n- Debug hardware/software integration issues.\n\nRequirements:\n- 1+ years of professional experience.\n- B.Tech / B.E. in Electronics, Electrical or related field.\n- Hands-on experience with C.\n- Hands-on experience with C++.\n- Hands-on experience with Embedded Systems.\n- Hands-on experience with Linux.\n\nNice to have:\n- IoT\n- Python\n- Verilog\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Business Analyst",
+    "company": "Saffron Retail Insights",
+    "location": "Gurugram, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Excel",
+      "SQL",
+      "Data Analysis",
+      "Communication"
+    ],
+    "preferred_skills": [
+      "Power BI",
+      "Agile",
+      "Jira"
+    ],
+    "summary": "Gather requirements from stakeholders. 4 core skills required.",
+    "description": "Saffron Retail Insights (fictional company — sample listing) is hiring a Business Analyst.\n\nAbout the role:\n- Gather requirements from stakeholders.\n- Analyse processes and recommend improvements.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree; MBA preferred.\n- Hands-on experience with Excel.\n- Hands-on experience with SQL.\n- Hands-on experience with Data Analysis.\n- Hands-on experience with Communication.\n\nNice to have:\n- Power BI\n- Agile\n- Jira\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Product Manager (Associate)",
+    "company": "Brightloom Commerce",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Product Management",
+      "Communication",
+      "Data Analysis",
+      "Agile"
+    ],
+    "preferred_skills": [
+      "SQL",
+      "Figma"
+    ],
+    "summary": "Define product requirements. 4 core skills required.",
+    "description": "Brightloom Commerce (fictional company — sample listing) is hiring a Product Manager (Associate).\n\nAbout the role:\n- Define product requirements.\n- Prioritise the roadmap with engineering and design.\n- Track product metrics.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Engineering or Business; MBA is a plus.\n- Hands-on experience with Product Management.\n- Hands-on experience with Communication.\n- Hands-on experience with Data Analysis.\n- Hands-on experience with Agile.\n\nNice to have:\n- SQL\n- Figma\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "company": "Opticore Robotics",
+    "location": "Chennai, India",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "Deep Learning",
+      "PyTorch"
+    ],
+    "preferred_skills": [
+      "C++",
+      "Docker"
+    ],
+    "summary": "Develop perception models for warehouse robots. 5 core skills required.",
+    "description": "Opticore Robotics (fictional company — sample listing) is hiring a Computer Vision Engineer.\n\nAbout the role:\n- Develop perception models for warehouse robots.\n- Optimise inference for edge devices.\n\nRequirements:\n- 2+ years of professional experience.\n- Master's degree in Computer Science, Electronics or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Computer Vision.\n- Hands-on experience with OpenCV.\n- Hands-on experience with Deep Learning.\n- Hands-on experience with PyTorch.\n\nNice to have:\n- C++\n- Docker\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Generative AI Engineer",
+    "company": "Lexicon Forge",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "experience_min": 2,
+    "experience_max": 5,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Python",
+      "Generative AI",
+      "LangChain",
+      "REST API",
+      "Natural Language Processing"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "AWS",
+      "FastAPI"
+    ],
+    "summary": "Build retrieval-augmented generation pipelines. 5 core skills required.",
+    "description": "Lexicon Forge (fictional company — sample listing) is hiring a Generative AI Engineer.\n\nAbout the role:\n- Build retrieval-augmented generation pipelines.\n- Evaluate LLM outputs.\n- Ship LLM features to production.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Generative AI.\n- Hands-on experience with LangChain.\n- Hands-on experience with REST API.\n- Hands-on experience with Natural Language Processing.\n\nNice to have:\n- Docker\n- AWS\n- FastAPI\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Junior Python Developer",
+    "company": "Lotus Civic Tech",
+    "location": "Patna, India",
+    "employment_type": "Full-time",
+    "experience_min": 0,
+    "experience_max": 2,
+    "experience_level": "Entry",
+    "required_skills": [
+      "Python",
+      "Django",
+      "SQL",
+      "Git",
+      "HTML"
+    ],
+    "preferred_skills": [
+      "PostgreSQL",
+      "JavaScript",
+      "Docker"
+    ],
+    "summary": "Build web portals for civic services. 5 core skills required.",
+    "description": "Lotus Civic Tech (fictional company — sample listing) is hiring a Junior Python Developer.\n\nAbout the role:\n- Build web portals for civic services.\n- Write Django models, views and tests.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- B.Tech / BCA / MCA in Computer Science or related field.\n- Hands-on experience with Python.\n- Hands-on experience with Django.\n- Hands-on experience with SQL.\n- Hands-on experience with Git.\n- Hands-on experience with HTML.\n\nNice to have:\n- PostgreSQL\n- JavaScript\n- Docker\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Web Developer Intern",
+    "company": "Lotus Civic Tech",
+    "location": "Patna, India",
+    "employment_type": "Internship",
+    "experience_min": 0,
+    "experience_max": 1,
+    "experience_level": "Internship",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "preferred_skills": [
+      "React",
+      "Git",
+      "Bootstrap"
+    ],
+    "summary": "Build responsive web pages. 3 core skills required.",
+    "description": "Lotus Civic Tech (fictional company — sample listing) is hiring a Web Developer Intern.\n\nAbout the role:\n- Build responsive web pages.\n- Fix UI bugs.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Students pursuing any undergraduate degree.\n- Hands-on experience with HTML.\n- Hands-on experience with CSS.\n- Hands-on experience with JavaScript.\n\nNice to have:\n- React\n- Git\n- Bootstrap\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Database Administrator",
+    "company": "Granite Fintech",
+    "location": "Mumbai, India",
+    "employment_type": "Full-time",
+    "experience_min": 3,
+    "experience_max": 6,
+    "experience_level": "Senior",
+    "required_skills": [
+      "PostgreSQL",
+      "MySQL",
+      "SQL",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Bash",
+      "Python"
+    ],
+    "summary": "Manage backups, replication and upgrades. 4 core skills required.",
+    "description": "Granite Fintech (fictional company — sample listing) is hiring a Database Administrator.\n\nAbout the role:\n- Manage backups, replication and upgrades.\n- Tune query performance.\n- Plan capacity.\n\nRequirements:\n- 3+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with PostgreSQL.\n- Hands-on experience with MySQL.\n- Hands-on experience with SQL.\n- Hands-on experience with Linux.\n\nNice to have:\n- AWS\n- Bash\n- Python\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Blockchain Developer",
+    "company": "Chainmint Studio",
+    "location": "Remote",
+    "employment_type": "Contract",
+    "experience_min": 1,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Solidity",
+      "Blockchain",
+      "JavaScript",
+      "Node.js"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "React"
+    ],
+    "summary": "Write and audit smart contracts. 4 core skills required.",
+    "description": "Chainmint Studio (fictional company — sample listing) is hiring a Blockchain Developer.\n\nAbout the role:\n- Write and audit smart contracts.\n- Build dApp front-ends.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree or equivalent experience.\n- Hands-on experience with Solidity.\n- Hands-on experience with Blockchain.\n- Hands-on experience with JavaScript.\n- Hands-on experience with Node.js.\n\nNice to have:\n- TypeScript\n- React\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Game Developer (Unity)",
+    "company": "Kitepath Apps",
+    "location": "Pune, India",
+    "employment_type": "Full-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "C#",
+      "Unity",
+      "Object-Oriented Programming"
+    ],
+    "preferred_skills": [
+      "Blockchain",
+      "Git"
+    ],
+    "summary": "Implement gameplay systems in Unity. 3 core skills required.",
+    "description": "Kitepath Apps (fictional company — sample listing) is hiring a Game Developer (Unity).\n\nAbout the role:\n- Implement gameplay systems in Unity.\n- Optimise rendering performance.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in Computer Science or related field.\n- Hands-on experience with C#.\n- Hands-on experience with Unity.\n- Hands-on experience with Object-Oriented Programming.\n\nNice to have:\n- Blockchain\n- Git\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Senior Full Stack Engineer",
+    "company": "Nimbus Ledger",
+    "location": "Bengaluru, India",
+    "employment_type": "Full-time",
+    "experience_min": 5,
+    "experience_max": 9,
+    "experience_level": "Senior",
+    "required_skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "System Design",
+      "AWS"
+    ],
+    "preferred_skills": [
+      "GraphQL",
+      "Kubernetes",
+      "Leadership"
+    ],
+    "summary": "Lead design of major features. 6 core skills required.",
+    "description": "Nimbus Ledger (fictional company — sample listing) is hiring a Senior Full Stack Engineer.\n\nAbout the role:\n- Lead design of major features.\n- Mentor engineers.\n- Own services end-to-end.\n\nRequirements:\n- 5+ years of professional experience.\n- Bachelor's degree in Computer Science or equivalent experience.\n- Hands-on experience with TypeScript.\n- Hands-on experience with React.\n- Hands-on experience with Node.js.\n- Hands-on experience with PostgreSQL.\n- Hands-on experience with System Design.\n- Hands-on experience with AWS.\n\nNice to have:\n- GraphQL\n- Kubernetes\n- Leadership\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Technical Writer",
+    "company": "Quillstack Systems",
+    "location": "Remote (India)",
+    "employment_type": "Part-time",
+    "experience_min": 1,
+    "experience_max": 3,
+    "experience_level": "Junior",
+    "required_skills": [
+      "Technical Writing",
+      "Communication",
+      "Git"
+    ],
+    "preferred_skills": [
+      "REST API",
+      "HTML"
+    ],
+    "summary": "Write developer documentation and API guides. 3 core skills required.",
+    "description": "Quillstack Systems (fictional company — sample listing) is hiring a Technical Writer.\n\nAbout the role:\n- Write developer documentation and API guides.\n- Work with engineers to document features.\n\nRequirements:\n- 1+ years of professional experience.\n- Bachelor's degree in English, Communications, Computer Science or related field.\n- Hands-on experience with Technical Writing.\n- Hands-on experience with Communication.\n- Hands-on experience with Git.\n\nNice to have:\n- REST API\n- HTML\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Digital Marketing Associate",
+    "company": "Brightloom Commerce",
+    "location": "Kolkata, India",
+    "employment_type": "Full-time",
+    "experience_min": 0,
+    "experience_max": 2,
+    "experience_level": "Entry",
+    "required_skills": [
+      "Digital Marketing",
+      "SEO",
+      "Communication",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Data Analysis"
+    ],
+    "summary": "Run campaigns across channels. 4 core skills required.",
+    "description": "Brightloom Commerce (fictional company — sample listing) is hiring a Digital Marketing Associate.\n\nAbout the role:\n- Run campaigns across channels.\n- Track and report campaign metrics.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Bachelor's degree in Marketing, Business or related field.\n- Hands-on experience with Digital Marketing.\n- Hands-on experience with SEO.\n- Hands-on experience with Communication.\n- Hands-on experience with Excel.\n\nNice to have:\n- Data Analysis\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Research Assistant – NLP",
+    "company": "Indus Language Lab (Academic, sample)",
+    "location": "Patna, India",
+    "employment_type": "Contract",
+    "experience_min": 0,
+    "experience_max": 2,
+    "experience_level": "Entry",
+    "required_skills": [
+      "Python",
+      "Natural Language Processing",
+      "Machine Learning"
+    ],
+    "preferred_skills": [
+      "PyTorch",
+      "Hugging Face",
+      "NLTK"
+    ],
+    "summary": "Build datasets for Indic language tasks. 3 core skills required.",
+    "description": "Indus Language Lab (Academic, sample) (fictional company — sample listing) is hiring a Research Assistant – NLP.\n\nAbout the role:\n- Build datasets for Indic language tasks.\n- Run baseline experiments.\n- Co-author reports.\n\nRequirements:\n- Freshers / entry-level candidates welcome.\n- Bachelor's or Master's degree in Computer Science or Linguistics.\n- Hands-on experience with Python.\n- Hands-on experience with Natural Language Processing.\n- Hands-on experience with Machine Learning.\n\nNice to have:\n- PyTorch\n- Hugging Face\n- NLTK\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  },
+  {
+    "title": "Power BI Developer",
+    "company": "Monsoon Metrics",
+    "location": "Remote",
+    "employment_type": "Contract",
+    "experience_min": 2,
+    "experience_max": 4,
+    "experience_level": "Mid",
+    "required_skills": [
+      "Power BI",
+      "SQL",
+      "Data Visualization",
+      "Excel"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Azure"
+    ],
+    "summary": "Design semantic models and dashboards. 4 core skills required.",
+    "description": "Monsoon Metrics (fictional company — sample listing) is hiring a Power BI Developer.\n\nAbout the role:\n- Design semantic models and dashboards.\n- Optimise DAX measures.\n\nRequirements:\n- 2+ years of professional experience.\n- Bachelor's degree in any discipline.\n- Hands-on experience with Power BI.\n- Hands-on experience with SQL.\n- Hands-on experience with Data Visualization.\n- Hands-on experience with Excel.\n\nNice to have:\n- Python\n- Azure\n",
+    "apply_url": null,
+    "is_sample": true,
+    "source": "sample-dataset"
+  }
+]
